@@ -1,0 +1,29 @@
+/* Shared overrides so every subpage matches the simple home page. Loaded after v2.css. */
+body{font-family:"Noto Sans KR",system-ui,sans-serif;word-break:keep-all}
+.page-curtain,.cursor-note,.sound-toggle,.sound-invitation,.motion-toggle,.read-progress,.brand-symbol,.menu-button{display:none!important}
+
+/* Header: same as home */
+.site-header{height:60px!important;position:sticky!important;top:0;inset:auto!important;background:rgba(7,7,17,.92)!important;backdrop-filter:blur(8px);border-bottom:1px solid #23233a!important;padding:0 max(24px,calc((100vw - 880px)/2))!important;gap:12px!important}
+.brand{font:700 15px "Noto Sans KR",system-ui,sans-serif!important;letter-spacing:0!important;gap:0!important}
+.brand .violet{color:#a78bfa}
+.site-nav{display:flex!important;position:static!important;inset:auto!important;flex-direction:row!important;gap:20px!important;margin-left:auto!important;background:none!important;padding:0!important;height:auto!important;opacity:1!important;visibility:visible!important;transform:none!important;border:0!important}
+.site-nav a{font:400 14px "Noto Sans KR",system-ui,sans-serif!important;color:#a5a3b8!important;padding:0!important;border:0!important;background:none!important;text-decoration:none}
+.site-nav a:hover{color:#f1effa!important}
+main{padding-top:0!important}
+
+/* Calmer type */
+.mono,.eyebrow,.section-label{font-size:12px!important;letter-spacing:.02em}
+.reveal{opacity:1!important;transform:none!important}
+
+/* Footer: compact contact line */
+.contact{background:none!important;padding-top:28px!important;padding-bottom:40px!important;border-top:1px solid #23233a}
+.contact .section-label,.contact-heading,.email-copy{display:none!important}
+.contact-links{margin-top:0!important;padding-top:0!important;border-top:0!important;gap:20px!important;font-size:14px!important;color:#a5a3b8}
+.footer-end{margin-top:12px!important;padding-top:0!important;border-top:0!important;font-size:13px!important}
+
+@media(max-width:560px){.site-nav{gap:14px!important}.site-nav a{font-size:13px!important}}
+.case-page{padding-top:32px!important}
+.archive-page{padding-top:40px!important}
+.contact-links{flex-direction:row!important;flex-wrap:wrap}
+.contact-links a,.footer-end a{min-height:32px!important}
+.footer-end{flex-direction:row!important;justify-content:space-between!important}
